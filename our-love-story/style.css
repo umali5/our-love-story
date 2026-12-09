@@ -1,0 +1,625 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Georgia, serif;
+    background: #fce8ed;
+    color: #a63d5c;
+}
+
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background:
+        radial-gradient(circle at top left, #fff5f7, transparent 45%),
+        #f8dce5;
+}
+
+
+.scrapbook {
+    background: #fffaf8;
+    width: 100%;
+    max-width: 650px;
+    padding: 55px 30px;
+    text-align: center;
+    border: 2px solid #efc2cf;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px #a63d5c20;
+    transform: rotate(-1deg);
+}
+
+
+.small-title {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #c76b83;
+}
+
+
+.heart {
+    font-size: 65px;
+    color: #df6685;
+    margin: 25px 0;
+    animation: heartbeat 1.5s infinite;
+}
+
+
+h1 {
+    font-size: clamp(32px, 6vw, 48px);
+    margin-bottom: 15px;
+}
+
+
+h2 {
+    font-size: 25px;
+    font-style: italic;
+    color: #d36b88;
+    margin-bottom: 25px;
+}
+
+
+.message {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+
+.date {
+    margin: 25px 0;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+
+button {
+    background: #d85c7d;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+button:hover {
+    background: #b93f62;
+    transform: scale(1.05);
+}
+
+
+.footer {
+    margin-top: 35px;
+    font-size: 13px;
+    color: #c17b8f;
+}
+
+
+.special-note {
+    margin: 15px 0 25px;
+    font-size: 12px;
+    font-style: italic;
+    color: #c76b83;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+
+/* RELATIONSHIP COUNTER */
+
+
+.counter-section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background: #fce8ed;
+}
+
+
+.counter-card {
+    background: #fffaf8;
+    width: 100%;
+    max-width: 750px;
+    padding: 50px 30px;
+    text-align: center;
+    border: 2px solid #efc2cf;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px #a63d5c20;
+}
+
+
+.counter-card h1 {
+    margin: 25px 0 15px;
+    color: #a63d5c;
+}
+
+
+.counter-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 35px 0;
+}
+
+
+.counter-box {
+    background: #fce8ed;
+    padding: 25px 15px;
+    border-radius: 12px;
+    width: 140px;
+    transition: 0.3s;
+}
+
+
+.counter-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #a63d5c20;
+}
+
+
+.counter-box h2 {
+    font-size: 40px;
+    color: #d85c7d;
+    margin-bottom: 10px;
+}
+
+
+.counter-box p {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #a63d5c;
+}
+
+
+.counting {
+    color: #d85c7d;
+    font-style: italic;
+}
+
+
+@media (max-width: 500px) {
+    .counter-container {
+        gap: 8px;
+    }
+
+
+    .counter-box {
+        width: 30%;
+        padding: 20px 5px;
+    }
+
+
+    .counter-box h2 {
+        font-size: 30px;
+    }
+}
+
+
+/* OUR LOVE STORY TIMELINE */
+
+
+.memories-section {
+    min-height: 100vh;
+    padding: 80px 25px;
+    text-align: center;
+    background: #fff5f7;
+}
+
+
+.memories-section h1 {
+    margin: 25px 0 15px;
+    color: #a63d5c;
+}
+
+
+.memory-container {
+    max-width: 1000px;
+    margin: 60px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+
+.memory-card {
+    width: 260px;
+}
+
+
+.polaroid {
+    background: #fffaf8;
+    padding: 12px 12px 25px;
+    box-shadow: 0 8px 25px #a63d5c25;
+    transform: rotate(-2deg);
+    transition: 0.3s;
+}
+
+
+.memory-card:nth-child(even) .polaroid {
+    transform: rotate(2deg);
+}
+
+
+.polaroid:hover {
+    transform: rotate(0deg) translateY(-8px);
+}
+
+
+.polaroid img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+
+.polaroid p {
+    margin-top: 15px;
+    font-style: italic;
+    color: #c76b83;
+}
+
+
+.memory-card h2 {
+    margin-top: 25px;
+    font-size: 22px;
+}
+
+
+.memory-card > p {
+    line-height: 1.7;
+    font-size: 14px;
+    color: #a63d5c;
+}
+
+
+@media (max-width: 600px) {
+    .memory-container {
+        gap: 45px;
+    }
+
+
+    .memory-card {
+        width: 85%;
+        max-width: 300px;
+    }
+}
+
+
+/* =====================================
+   REASONS I LOVE YOU SECTION
+===================================== */
+
+.reasons-section {
+    min-height: 100vh;
+    padding: 100px 20px;
+    background: #fce8ed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reasons-card {
+    width: 100%;
+    max-width: 950px;
+    padding: 60px 40px;
+
+    background: #fffaf5;
+    border: 2px solid #edc3cf;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(180, 90, 120, 0.12);
+
+    text-align: center;
+}
+
+.reasons-card h1 {
+    color: #a64265;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.reasons-card .message {
+    color: #98536b;
+    margin-bottom: 35px;
+}
+
+/* REASONS GRID */
+
+.reasons-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* INDIVIDUAL REASON CARDS */
+
+.reason-box {
+    background: #fce9ee;
+    border: 1px solid #f2c8d4;
+    border-radius: 12px;
+
+    padding: 25px 18px;
+
+    cursor: pointer;
+    color: #98445f;
+    font-family: inherit;
+    text-align: center;
+
+    min-height: 190px;
+
+    transition: all 0.3s ease;
+}
+
+.reason-box:hover {
+    transform: translateY(-7px);
+    background: #f9dce5;
+
+    box-shadow: 0 8px 20px rgba(180, 90, 120, 0.15);
+}
+
+.reason-icon {
+    display: block;
+    font-size: 32px;
+    color: #d65c85;
+    margin-bottom: 12px;
+}
+
+.reason-box h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+/* HIDDEN ROMANTIC MESSAGES */
+
+.reason-message {
+    display: none;
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin-top: 15px;
+    color: #875064;
+}
+
+.reason-box.active .reason-message {
+    display: block;
+    animation: revealMessage 0.4s ease;
+}
+
+/* CLICK HINT */
+
+.click-hint {
+    display: block;
+
+    font-size: 11px;
+    margin-top: 12px;
+
+    color: #c16c89;
+    font-style: italic;
+}
+
+.reason-box.active .click-hint {
+    display: none;
+}
+
+/* ACTIVE CARD */
+
+.reason-box.active {
+    background: #fff0f4;
+    border-color: #d77c9b;
+}
+
+/* FOOTER */
+
+.reasons-footer {
+    color: #b05271;
+    font-style: italic;
+    font-size: 18px;
+    margin-top: 35px;
+}
+
+/* ANIMATION */
+
+@keyframes revealMessage {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 700px) {
+
+    .reasons-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reasons-card {
+        padding: 40px 20px;
+    }
+
+    .reasons-card h1 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .reasons-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* BACKGROUND MUSIC BUTTON */
+
+#musicButton {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+
+    background: #d65c85;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    padding: 12px 22px;
+
+    font-size: 14px;
+    font-family: inherit;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 12px rgba(180, 90, 120, 0.25);
+
+    transition: 0.3s ease;
+}
+
+#musicButton:hover {
+    background: #a64265;
+    transform: scale(1.05);
+}
+/* LOVE LETTER SECTION */
+
+.love-letter {
+    padding: 100px 20px;
+    text-align: center;
+    background: #fff8f0;
+}
+
+.letter-container {
+    max-width: 650px;
+    margin: auto;
+}
+
+.letter-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.letter-subtitle {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #b47b7b;
+}
+
+.love-letter h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #754c4c;
+    margin-bottom: 15px;
+}
+
+.letter-description {
+    color: #806c6c;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+#openLetter {
+    background: #b97878;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#openLetter:hover {
+    background: #965c5c;
+    transform: translateY(-3px);
+}
+
+.letter-content {
+    display: none;
+    background: #fffdf7;
+    padding: 40px;
+    margin-top: 35px;
+    text-align: left;
+    border: 1px solid #eadcc9;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    animation: letterOpen 0.7s ease;
+}
+
+.letter-content.show {
+    display: block;
+}
+
+.letter-content h3 {
+    font-family: Georgia, serif;
+    color: #754c4c;
+    margin-bottom: 20px;
+}
+
+.letter-content p {
+    color: #5e5050;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.letter-ending {
+    margin-top: 30px;
+}
+
+@keyframes letterOpen {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .letter-content {
+        padding: 25px;
+    }
+
+    .love-letter h2 {
+        font-size: 30px;
+    }
+}

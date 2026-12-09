@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>Our Little Love Story ❤️</title>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    
+<audio id="backgroundMusic" loop>
+    <source src="./music/our-song.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" onclick="toggleMusic()">
+    ♫ Play Music
+</button>
+
+    <!-- HOMEPAGE -->
+    <main class="hero">
+        <div class="scrapbook">
+
+
+            
+
+
+            <div class="heart">♥</div>
+
+
+            <h1>Happy Anniversary!</h1>
+
+
+            <h2>My Love ♡</h2>
+
+
+            <p class="message">
+                Every love story is beautiful,
+                but ours is my favorite.
+            </p>
+
+
+            <div class="date">
+                Since November 18, 2023
+            </div>
+
+
+            <p class="special-note">
+                P.S. KAHIT NA HINDI TAYO TALAGA
+                NAG-START SA DATE NA YAN ♡
+            </p>
+
+
+            <button onclick="openStory()">
+                Open Our Story ♡
+            </button>
+
+
+            <p class="footer">
+                Made with love, just for you.
+            </p>
+
+
+        </div>
+    </main>
+
+
+
+
+    <!-- RELATIONSHIP COUNTER -->
+    <section class="counter-section" id="our-story">
+
+
+        <div class="counter-card">
+
+
+            <p class="small-title">
+                ✿ A BEAUTIFUL JOURNEY ✿
+            </p>
+
+
+            <h1>Every Second With You</h1>
+
+
+            <p class="message">
+                We've been together for...
+            </p>
+
+
+            <div class="counter-container">
+
+
+                <div class="counter-box">
+                    <h2 id="years">0</h2>
+                    <p>YEARS</p>
+                </div>
+
+
+                <div class="counter-box">
+                    <h2 id="months">0</h2>
+                    <p>MONTHS</p>
+                </div>
+
+
+                <div class="counter-box">
+                    <h2 id="days">0</h2>
+                    <p>DAYS</p>
+                </div>
+
+
+            </div>
+
+
+            <h2 class="counting">
+                And counting... ♥
+            </h2>
+
+
+            <p class="date">
+                November 18, 2023
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+<!-- OUR LOVE STORY TIMELINE -->
+<section class="memories-section" id="memories">
+
+
+    <p class="small-title">✿ OUR JOURNEY TOGETHER ✿</p>
+
+
+    <h1>Our Little Memories</h1>
+
+
+    <p class="message">
+        Every picture holds a memory,
+        and every memory reminds me how lucky I am to have you.
+    </p>
+
+
+    <div class="memory-container">
+
+
+        <!-- MEMORY 1 -->
+        <div class="memory-card">
+            <div class="polaroid">
+                <img src="images/memory1.jpg" alt="Our first memory">
+              
+            </div>
+
+
+           
+        </div>
+
+
+        <!-- MEMORY 2 -->
+        <div class="memory-card">
+            <div class="polaroid">
+                <img src="images/memory2.jpg" alt="Our favorite memory">
+               
+            </div>
+
+
+            
+        </div>
+
+
+        <!-- MEMORY 3 -->
+        <div class="memory-card">
+            <div class="polaroid">
+                <img src="images/memory3.jpg" alt="Another special memory">
+                
+            </div>
+
+
+            
+        </div>
+
+
+    </div>
+
+
+</section>
+
+<!-- REASONS I LOVE YOU -->
+<section class="reasons-section" id="reasons">
+
+    <div class="reasons-card">
+
+        <p class="small-title">✿ A LITTLE REMINDER ✿</p>
+
+        <h1>Reasons why I Love You ♡</h1>
+
+        <p class="message">
+           Maraming rason kung bakit mahal kita,
+            but here are just a few...
+        </p>
+
+        <div class="reasons-container">
+
+            <button class="reason-box" onclick="toggleReason(this)">
+                <span class="reason-icon">♡</span>
+                <h3>Your Smile</h3>
+                <p class="reason-message">
+                 Wala love eh tuwing nakikita ko na ngiti mo feeling ko aking ang mundo mwahhahah sarap lang pag masdan ng mga ngiti mo.
+                </p>
+                <span class="click-hint">Click to reveal ♡</span>
+            </button>
+
+            <button class="reason-box" onclick="toggleReason(this)">
+                <span class="reason-icon">♡</span>
+                <h3>Your Personality</h3>
+                <p class="reason-message">
+                    Gustong gusto ko lang kung sino ikaw lalo na pagiging kalog mo!!! 
+                </p>
+                <span class="click-hint">Click to reveal ♡</span>
+            </button>
+
+            <button class="reason-box" onclick="toggleReason(this)">
+                <span class="reason-icon">♡</span>
+                <h3>The Way You Care</h3>
+                <p class="reason-message">
+                    Nakikita ko kung gaano mo ako inaalagaan tuwing ako ay nangangailangan.
+                    
+
+                </p>
+                <span class="click-hint">Click to reveal ♡</span>
+            </button>
+
+            <button class="reason-box" onclick="toggleReason(this)">
+                <span class="reason-icon">♡</span>
+                <h3>Your Laugh</h3>
+                <p class="reason-message">
+                    Isa sa paburito kong naririnig is ung tawa mo. Tuwing naririnig ko tawa mo parang gusto ko na lang pakinggan paulit-ulit.
+                </p>
+                <span class="click-hint">Click to reveal ♡</span>
+            </button>
+
+            <button class="reason-box" onclick="toggleReason(this)">
+                <span class="reason-icon">♡</span>
+                <h3>Being With You</h3>
+                <p class="reason-message">
+                    May gawin man or wala tuwing magkasama basta ikaw yan masaya ako. kung hindi ikaw wag na lng mabuhay :<<
+                </p>
+                <span class="click-hint">Click to reveal ♡</span>
+            </button>
+
+            <button class="reason-box" onclick="toggleReason(this)">
+                <span class="reason-icon">♡</span>
+                <h3>Simply Because It's You</h3>
+                <p class="reason-message">
+                  And dami kong sinabi na rason pero hindi ko naman talaga kailangan ng special reason para lang mahalin ka.
+                    I love you for who you are, and I'll keep choosing you every day.
+                </p>
+                <span class="click-hint">Click to reveal ♡</span>
+            </button>
+
+        </div>
+
+        <p class="reasons-footer">
+            And these are just a few of the reasons... ♥
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Love Letter Section -->
+<section class="love-letter" id="love-letter">
+
+    <div class="letter-container">
+
+        <div class="letter-icon">💌</div>
+
+        <p class="letter-subtitle">A LITTLE SOMETHING FOR YOU</p>
+
+        <h2>A Letter For You</h2>
+
+        <p class="letter-description">
+            There are things I want to tell you,
+            and I put them all into this little letter.
+        </p>
+
+        <button id="openLetter">Open My Letter ❤️</button>
+
+        <div class="letter-content" id="letterContent">
+
+            <h3>My Love,</h3>
+
+            <p>
+               Hindi ko alam saan ako mag sisimula, pero gusto ko po malaman mo na kung gaano po ako ka grateful na meron akong ikaw.
+
+            <p>
+                Bawat minutong kasama ka love sobra ko po pinapahalagahan. Ginagawa mong espesyal ang mga ordinaryong araw lang para sa akin love ko. 
+                At non-stop mo ko binibigyan ng dahilan para ngumiti sa araw araw kahit na madalas ang tampuhan at pag tatalo gaanon paren pag tingin ko sayo mahal na mahal paren kita love mas tumatagal mas lumalalim pag mamahal ko sayo.
+                
+            </p>
+
+            <p>
+                I may not always find the perfect words to express
+                how much I love you, but I hope my actions remind
+                you every day how special you are to me. love hindi 
+                man ako perfect na tao madalas man nagkakamali sa mga bagay bagay 
+                mas pipiliin ko itama lahat ng mga pagkukulang ko at pagkakamali ko kasama ka im sorry kung napagsasalitaan kita ng masasakit na salita tuwing may tampuhan 
+                pangako ko sayo na pag susumikapan ko maging better person para sayo i love you so much love! baka mag taka ka bat onti lng pics nasa taas masyado kasi marami para ilagay ang mga masasaya nating memories and yan pala napili kong background music kasi naalala kita dyan :>> .
+
+            </p>
+
+            <p>
+                Thank you for being you, for staying, and for
+                making this journey together beautiful.
+            </p>
+
+            <p>
+                I love you, always and in all ways. ❤️
+            </p>
+
+            <h3 class="letter-ending">Forever yours,</h3>
+            <p>Love ❤️</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
